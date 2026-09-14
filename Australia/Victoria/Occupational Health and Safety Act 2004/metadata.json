@@ -1,0 +1,23 @@
+{
+  "table_of_provisions": "1-10",
+  "page_correction_index": 10,
+  "url": "https://www.legislation.vic.gov.au/in-force/acts/occupational-health-and-safety-act-2004/045",
+  "feed": {
+    "supports_feed": false
+  },
+  "scraper": {
+        "type": "vic",
+        "supports_scraper": true,
+        "last_polled_time": "",
+        "tracked_fields": {
+            "latest_version_num": "045",
+            "previous_period": "",
+            "current_size": "",
+            "pdf_id": "",
+            "published_date": ""
+        }
+    },
+    "updates_available_on": [
+        "act.reprint"
+    ]
+}

@@ -1,0 +1,22 @@
+{
+  "url": "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fa%2Fresidential%20tenancies%20act%201995",
+  "feed": {
+    "supports_feed": false
+  }
+  ,
+  "scraper": {
+        "type": "sa",
+        "supports_scraper": true,
+        "last_polled_time": "",
+        "tracked_fields": {
+            "latest_version_num": "",
+            "previous_period": "(28 April 2025 - 14 January 2026, Authorised)",
+            "current_size": "0.94Mb",
+            "pdf_id": "",
+            "published_date": ""
+        }
+    },
+    "updates_available_on": [
+        "act.reprint"
+    ]
+}

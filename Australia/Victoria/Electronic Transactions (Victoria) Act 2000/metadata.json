@@ -1,0 +1,24 @@
+{
+  "table_of_provisions": "1-2",
+  "page_correction_index": 2,
+  "url": "https://www.legislation.vic.gov.au/in-force/acts/electronic-transactions-victoria-act-2000/004",
+  "feed": {
+    "supports_feed": false
+  },
+  "scraper": {
+        "type": "vic",
+        "supports_scraper": true,
+        "last_polled_time": "",
+        "tracked_fields": {
+            "latest_version_num": "004",
+            "previous_period": "",
+            "current_size": "",
+            "pdf_id": "",
+            "published_date": ""
+        }
+    },
+    "updates_available_on": [
+        "act.reprint"
+    ]
+  
+}

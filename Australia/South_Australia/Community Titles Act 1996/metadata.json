@@ -1,0 +1,23 @@
+{
+  "url": "https://www.legislation.sa.gov.au/lz?path=/c/a/community%20titles%20act%201996",
+  "feed": {
+    "supports_feed": false
+  }
+  ,
+  "scraper": {
+        "type": "sa",
+        "supports_scraper": true,
+        "last_polled_time": "",
+        "tracked_fields": {
+            "latest_version_num": "",
+            "previous_period": "(19 March 2021 - 08 December 2021, Authorised)",
+            "current_size": "0.81Mb",
+            "pdf_id": "",
+            "published_date": ""
+        }
+    }
+    ,
+    "updates_available_on": [
+        "act.reprint"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+  "table_of_provisions": "1-1",
+  "page_correction_index": null,
+  "url": "https://legislation.nt.gov.au/en/Legislation/UNIT-TITLE-SCHEMES-GENERAL-PROVISIONS-AND-TRANSITIONAL-MATTERS-REGULATIONS-2009",
+  "feed": {
+    "supports_feed": false
+  }
+  ,
+  "scraper": {
+        "type": "nt",
+        "supports_scraper": true,
+        "last_polled_time": "",
+        "tracked_fields": {
+            "latest_version_num": "",
+            "previous_period": "",
+            "current_size": "",
+            "pdf_id": "12244",
+            "published_date": ""
+        }
+    }
+    ,
+    "updates_available_on": [
+        "act.reprint"
+    ]
+}

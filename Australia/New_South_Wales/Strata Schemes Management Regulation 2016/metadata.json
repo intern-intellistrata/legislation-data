@@ -1,0 +1,19 @@
+{
+    "table_of_provisions": "2-6",
+    "page_correction_index": 0,
+    "url": "",
+    "feed": {
+        "url": "http://legislation.nsw.gov.au/feed?desc=New%20or%20updated%20versions%20of%20Strata%20Schemes%20Management%20Regulation%202016&id=title&name=Strata%20Schemes%20Management%20Regulation%202016&query=VersionSeriesId=%22c76783d8-bc94-4907-a55f-6d9532f6b518%22%20AND%20PrintType=(%22reprint%22%20OR%20%22published%22)",
+        "supports_feed": true,
+        "last_feed_updated": "2026-08-21T00:00:00+10:00",
+        "last_polled_time": "2026-08-28T10:00:48.421772+05:30",
+        "etag": "",
+        "last_entry_updates": {
+            "sl-2016-0501__Current_version": "2026-08-21T00:00:00+10:00"
+        }
+    },
+    "updates_available_on": [
+        "reprint",
+        "published"
+    ]
+}

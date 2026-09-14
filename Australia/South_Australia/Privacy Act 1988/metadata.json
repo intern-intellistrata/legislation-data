@@ -1,0 +1,22 @@
+{
+  "url": "",
+  "feed": {
+    "supports_feed": false
+  }
+  ,
+  "scraper": {
+        "type": "sa",
+        "supports_scraper": false,
+        "last_polled_time": "",
+        "tracked_fields": {
+            "latest_version_num": "",
+            "previous_period": "",
+            "current_size": "",
+            "pdf_id": "",
+            "published_date": ""
+        }
+    },
+    "updates_available_on": [
+        "act.reprint"
+    ]
+}

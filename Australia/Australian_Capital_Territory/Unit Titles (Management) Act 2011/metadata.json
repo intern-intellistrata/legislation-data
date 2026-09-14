@@ -1,0 +1,25 @@
+{
+  "table_of_provisions": "3-12",
+  "page_correction_index": 12,
+  "url": "https://www.legislation.act.gov.au/a/2011-41",
+  "feed": {
+    "supports_feed": false
+  }
+   ,
+  "scraper": {
+        "type": "act",
+        "supports_scraper": true,
+        "last_polled_time": "",
+        "tracked_fields": {
+            "latest_version_num": "",
+            "previous_period": "",
+            "current_size": "",
+            "pdf_id": "",
+            "published_date": "26 June 2026"
+        }
+    }
+    ,
+    "updates_available_on": [
+        "act.reprint"
+    ]
+}

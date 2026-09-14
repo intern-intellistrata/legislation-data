@@ -1,0 +1,22 @@
+{
+  "url": "https://www.legislation.sa.gov.au/lz?path=/c/a/south%20australian%20civil%20and%20administrative%20tribunal%20act%202013",
+  "feed": {
+    "supports_feed": false
+  }
+  ,
+  "scraper": {
+        "type": "sa",
+        "supports_scraper": true,
+        "last_polled_time": "",
+        "tracked_fields": {
+            "latest_version_num": "",
+            "previous_period": " (28 April 2025 - 31 May 2025, Authorised)",
+            "current_size": "505.4kb",
+            "pdf_id": "",
+            "published_date": ""
+        }
+    },
+    "updates_available_on": [
+        "act.reprint"
+    ]
+}

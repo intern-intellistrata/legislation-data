@@ -1,0 +1,23 @@
+{
+  "table_of_provisions": "1-38",
+  "page_correction_index": 38,
+  "url": "https://www.legislation.vic.gov.au/in-force/acts/residential-tenancies-act-1997/113",
+  "feed": {
+    "supports_feed": false
+  },
+  "scraper": {
+        "type": "vic",
+        "supports_scraper": true,
+        "last_polled_time": "",
+        "tracked_fields": {
+            "latest_version_num": "133",
+            "previous_period": "",
+            "current_size": "",
+            "pdf_id": "",
+            "published_date": ""
+        }
+    },
+    "updates_available_on": [
+        "act.reprint"
+    ]
+}

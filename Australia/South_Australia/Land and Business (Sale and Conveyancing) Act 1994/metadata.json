@@ -1,0 +1,23 @@
+{
+  "url": "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fa%2Fland%20and%20business%20(sale%20and%20conveyancing)%20act%201994",
+  "feed": {
+    "supports_feed": false
+  }
+  ,
+  "scraper": {
+        "type": "sa",
+        "supports_scraper": true,
+        "last_polled_time": "",
+        "tracked_fields": {
+            "latest_version_num": "",
+            "previous_period": "(01 January 2024 - 14 January 2026, Authorised)",
+            "current_size": "435.9kb",
+            "pdf_id": "",
+            "published_date": ""
+        }
+    }
+    ,
+    "updates_available_on": [
+        "act.reprint"
+    ]
+}
