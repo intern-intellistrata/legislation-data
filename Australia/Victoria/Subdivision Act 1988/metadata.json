@@ -1,16 +1,16 @@
 {
-  "table_of_provisions": "1-4",
-  "page_correction_index": 4,
-  "url": "https://www.legislation.vic.gov.au/in-force/acts/subdivision-act-1988/084",
-  "feed": {
-    "supports_feed": false
-  },
-  "scraper": {
+    "table_of_provisions": "1-4",
+    "page_correction_index": 4,
+    "url": "https://www.legislation.vic.gov.au/in-force/acts/subdivision-act-1988/085",
+    "feed": {
+        "supports_feed": false
+    },
+    "scraper": {
         "type": "vic",
         "supports_scraper": true,
-        "last_polled_time": "",
+        "last_polled_time": "2026-09-14T14:11:47.445669+05:30",
         "tracked_fields": {
-            "latest_version_num": "084",
+            "latest_version_num": "085",
             "previous_period": "",
             "current_size": "",
             "pdf_id": "",

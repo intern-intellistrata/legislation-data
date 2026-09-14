@@ -1,16 +1,16 @@
 {
-  "table_of_provisions": "1-34",
-  "page_correction_index": 34,
-  "url": "https://www.legislation.vic.gov.au/in-force/acts/building-act-1993/150",
-  "feed": {
-    "supports_feed": false
-  },
-  "scraper": {
+    "table_of_provisions": "1-36",
+    "page_correction_index": 36,
+    "url": "https://www.legislation.vic.gov.au/in-force/acts/building-act-1993/151",
+    "feed": {
+        "supports_feed": false
+    },
+    "scraper": {
         "type": "vic",
         "supports_scraper": true,
-        "last_polled_time": "",
+        "last_polled_time": "2026-09-14T14:13:32.838261+05:30",
         "tracked_fields": {
-            "latest_version_num": "150",
+            "latest_version_num": "151",
             "previous_period": "",
             "current_size": "",
             "pdf_id": "",

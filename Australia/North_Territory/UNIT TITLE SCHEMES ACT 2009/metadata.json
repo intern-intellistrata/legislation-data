@@ -1,15 +1,14 @@
 {
-  "table_of_provisions": "1-6",
-  "page_correction_index": null,
-  "url": "https://legislation.nt.gov.au/Legislation/UNIT-TITLE-SCHEMES-ACT-2009",
-  "feed": {
-    "supports_feed": false
-  }
-  ,
-  "scraper": {
+    "table_of_provisions": "1-6",
+    "page_correction_index": null,
+    "url": "https://legislation.nt.gov.au/Legislation/UNIT-TITLE-SCHEMES-ACT-2009",
+    "feed": {
+        "supports_feed": false
+    },
+    "scraper": {
         "type": "nt",
         "supports_scraper": true,
-        "last_polled_time": "",
+        "last_polled_time": "2026-09-14T13:55:34.739375+05:30",
         "tracked_fields": {
             "latest_version_num": "",
             "previous_period": "",
@@ -17,8 +16,7 @@
             "pdf_id": "12243",
             "published_date": ""
         }
-    }
-    ,
+    },
     "updates_available_on": [
         "act.reprint"
     ]

@@ -1,15 +1,14 @@
 {
-  "table_of_provisions": "1-3",
-  "page_correction_index": null,
-  "url": "https://legislation.nt.gov.au/en/Legislation/LICENSED-SURVEYORS-ACT-1983",
-  "feed": {
-    "supports_feed": false
-  }
-  ,
-  "scraper": {
+    "table_of_provisions": "1-3",
+    "page_correction_index": null,
+    "url": "https://legislation.nt.gov.au/en/Legislation/LICENSED-SURVEYORS-ACT-1983",
+    "feed": {
+        "supports_feed": false
+    },
+    "scraper": {
         "type": "nt",
         "supports_scraper": true,
-        "last_polled_time": "",
+        "last_polled_time": "2026-09-14T13:56:37.672956+05:30",
         "tracked_fields": {
             "latest_version_num": "",
             "previous_period": "",
@@ -17,8 +16,7 @@
             "pdf_id": "11949",
             "published_date": ""
         }
-    }
-    ,
+    },
     "updates_available_on": [
         "act.reprint"
     ]

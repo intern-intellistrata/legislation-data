@@ -4,7 +4,7 @@
         "url": "https://www.legislation.tas.gov.au/feed?desc=Stat%20rules%20under%20Strata%20Titles%20Act%201998&id=related&name=Strata%20Titles%20Act%201998&query=PrintType=%22reprint%22%20AND%20enabling.acts=%22act-1998-017%22%20AND%20PitValid=%40pointInTime(%2220260728113644%22)",
         "supports_feed": true,
         "last_feed_updated": "2026-07-28T20:04:28+10:00",
-        "last_polled_time": "2026-08-28T10:03:08.150766+05:30",
+        "last_polled_time": "2026-09-14T14:18:09.438679+05:30",
         "etag": "",
         "last_entry_updates": {
             "sr-1998-058": "2024-11-22T00:00:00+10:00",

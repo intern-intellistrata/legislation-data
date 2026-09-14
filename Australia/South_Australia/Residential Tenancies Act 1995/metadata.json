@@ -1,13 +1,12 @@
 {
-  "url": "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fa%2Fresidential%20tenancies%20act%201995",
-  "feed": {
-    "supports_feed": false
-  }
-  ,
-  "scraper": {
+    "url": "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fa%2Fresidential%20tenancies%20act%201995",
+    "feed": {
+        "supports_feed": false
+    },
+    "scraper": {
         "type": "sa",
         "supports_scraper": true,
-        "last_polled_time": "",
+        "last_polled_time": "2026-09-14T13:53:28.047781+05:30",
         "tracked_fields": {
             "latest_version_num": "",
             "previous_period": "(28 April 2025 - 14 January 2026, Authorised)",

@@ -1,15 +1,14 @@
 {
-  "table_of_provisions": "3-5",
-  "page_correction_index": 6,
-  "url": "https://www.legislation.act.gov.au/sl/2011-39",
-  "feed": {
-    "supports_feed": false
-  }
-  ,
-  "scraper": {
+    "table_of_provisions": "3-5",
+    "page_correction_index": 6,
+    "url": "https://www.legislation.act.gov.au/sl/2011-39",
+    "feed": {
+        "supports_feed": false
+    },
+    "scraper": {
         "type": "act",
         "supports_scraper": true,
-        "last_polled_time": "",
+        "last_polled_time": "2026-09-14T14:27:31.225023+05:30",
         "tracked_fields": {
             "latest_version_num": "",
             "previous_period": "",

@@ -6,7 +6,7 @@
         "url": "https://www.legislation.qld.gov.au:443/feed?desc=New%20or%20updated%20versions%20of%20Anti-Discrimination%20Act%201991&id=title&name=Anti-Discrimination%20Act%201991&query=VersionSeriesId=%225b69e295-f76d-4b2c-9633-9e7012e8acdf%22%20AND%20PrintType=(%22act.reprint%22%20OR%20%22act.new%22%20OR%20%22bill.first%22%20OR%20%20%22bill.firstnongovintro%22%20OR%20%22bill.third%22)",
         "supports_feed": true,
         "last_feed_updated": "",
-        "last_polled_time": "2026-08-28T10:01:10.353625+05:30",
+        "last_polled_time": "2026-09-14T14:25:10.313778+05:30",
         "etag": "",
         "last_entry_ids": []
     },

@@ -1,14 +1,14 @@
 {
-  "table_of_provisions": "1-8",
-  "page_correction_index": 8,
-  "url": "https://www.legislation.vic.gov.au/in-force/acts/transfer-land-act-1958/184",
-  "feed": {
-    "supports_feed": false
-  },
-  "scraper": {
+    "table_of_provisions": "1-8",
+    "page_correction_index": 8,
+    "url": "https://www.legislation.vic.gov.au/in-force/acts/transfer-land-act-1958/184",
+    "feed": {
+        "supports_feed": false
+    },
+    "scraper": {
         "type": "vic",
         "supports_scraper": true,
-        "last_polled_time": "",
+        "last_polled_time": "2026-09-14T14:11:05.944959+05:30",
         "tracked_fields": {
             "latest_version_num": "184",
             "previous_period": "",

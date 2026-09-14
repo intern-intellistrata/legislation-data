@@ -1,13 +1,12 @@
 {
-  "url": "https://www.legislation.sa.gov.au/lz?path=/c/a/law%20of%20property%20act%201936",
-  "feed": {
-    "supports_feed": false
-  }
-  ,
-  "scraper": {
+    "url": "https://www.legislation.sa.gov.au/lz?path=/c/a/law%20of%20property%20act%201936",
+    "feed": {
+        "supports_feed": false
+    },
+    "scraper": {
         "type": "sa",
         "supports_scraper": true,
-        "last_polled_time": "",
+        "last_polled_time": "2026-09-14T13:54:45.515960+05:30",
         "tracked_fields": {
             "latest_version_num": "",
             "previous_period": "(01 January 2025 - 14 January 2026, Authorised)",
@@ -15,8 +14,7 @@
             "pdf_id": "",
             "published_date": ""
         }
-    }
-    ,
+    },
     "updates_available_on": [
         "act.reprint"
     ]

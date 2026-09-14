@@ -1,15 +1,14 @@
 {
-  "table_of_provisions": "1-2",
-  "page_correction_index": null,
-  "url": "https://legislation.nt.gov.au/en/Legislation/REAL-PROPERTY-UNIT-TITLES-ACT-1975",
-  "feed": {
-    "supports_feed": false
-  }
- ,
-  "scraper": {
+    "table_of_provisions": "1-2",
+    "page_correction_index": null,
+    "url": "https://legislation.nt.gov.au/en/Legislation/REAL-PROPERTY-UNIT-TITLES-ACT-1975",
+    "feed": {
+        "supports_feed": false
+    },
+    "scraper": {
         "type": "nt",
         "supports_scraper": true,
-        "last_polled_time": "",
+        "last_polled_time": "2026-09-14T13:56:50.829974+05:30",
         "tracked_fields": {
             "latest_version_num": "",
             "previous_period": "",
@@ -17,8 +16,7 @@
             "pdf_id": "12167",
             "published_date": ""
         }
-    }
-    ,
+    },
     "updates_available_on": [
         "act.reprint"
     ]

@@ -1,13 +1,12 @@
 {
-  "url": "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fa%2Freal%20property%20act%201886",
-  "feed": {
-    "supports_feed": false
-  }
-  ,
-  "scraper": {
+    "url": "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fa%2Freal%20property%20act%201886",
+    "feed": {
+        "supports_feed": false
+    },
+    "scraper": {
         "type": "sa",
         "supports_scraper": true,
-        "last_polled_time": "",
+        "last_polled_time": "2026-09-14T13:53:39.348800+05:30",
         "tracked_fields": {
             "latest_version_num": "",
             "previous_period": "(22 June 2023 - 29 July 2026, Authorised)",
