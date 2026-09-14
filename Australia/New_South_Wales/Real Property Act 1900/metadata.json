@@ -6,7 +6,7 @@
         "url": "http://legislation.nsw.gov.au:80/feed?desc=New%20or%20updated%20versions%20of%20Real%20Property%20Act%201900&id=title&name=Real%20Property%20Act%201900&query=VersionSeriesId=%220601b59c-1513-45b3-b3b8-dce91340872e%22%20AND%20PrintType=(%22act.reprint%22%20OR%20%22act.new%22%20OR%20%22bill.first%22%20OR%20%20%22bill.firstnongovintro%22%20OR%20%22bill.third%22)",
         "supports_feed": true,
         "last_feed_updated": "",
-        "last_polled_time": "2026-09-14T14:03:52.065619+05:30",
+        "last_polled_time": "2026-09-14T21:10:59.380533+05:30",
         "etag": "",
         "last_entry_ids": []
     },
