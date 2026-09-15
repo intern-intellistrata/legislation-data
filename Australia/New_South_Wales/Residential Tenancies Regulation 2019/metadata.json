@@ -6,7 +6,7 @@
         "url": "http://legislation.nsw.gov.au:80/feed?desc=New%20or%20updated%20versions%20of%20Residential%20Tenancies%20Regulation%202019&id=title&name=Residential%20Tenancies%20Regulation%202019&query=VersionSeriesId=%227a43cfa2-0bce-4a0e-8fac-29858b461f9d%22%20AND%20PrintType=(%22reprint%22%20OR%20%22published%22)",
         "supports_feed": true,
         "last_feed_updated": "2026-09-11T00:00:00+10:00",
-        "last_polled_time": "2026-09-14T21:05:56.828954+05:30",
+        "last_polled_time": "2026-09-15T10:29:12.836037+05:30",
         "etag": "",
         "last_entry_updates": {
             "sl-2019-0629__Current_version": "2026-09-11T00:00:00+10:00"

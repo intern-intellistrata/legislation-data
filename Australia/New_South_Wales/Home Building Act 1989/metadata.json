@@ -6,7 +6,7 @@
         "url": "http://legislation.nsw.gov.au:80/feed?desc=New%20or%20updated%20versions%20of%20Home%20Building%20Act%201989&id=title&name=Home%20Building%20Act%201989&query=VersionSeriesId=%220f1533cd-7dcc-46d7-ab43-2af3dc161304%22%20AND%20PrintType=(%22act.reprint%22%20OR%20%22act.new%22%20OR%20%22bill.first%22%20OR%20%20%22bill.firstnongovintro%22%20OR%20%22bill.third%22)",
         "supports_feed": true,
         "last_feed_updated": "",
-        "last_polled_time": "2026-09-14T21:06:38.053700+05:30",
+        "last_polled_time": "2026-09-15T10:29:24.417410+05:30",
         "etag": "",
         "last_entry_ids": []
     },
