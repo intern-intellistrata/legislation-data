@@ -6,7 +6,7 @@
         "url": "http://legislation.nsw.gov.au:80/feed?desc=New%20or%20updated%20versions%20of%20Property%20and%20Stock%20Agents%20Act%202002&id=title&name=Property%20and%20Stock%20Agents%20Act%202002&query=VersionSeriesId=%226938bb8f-fb45-4b7d-9d5e-c62346b18059%22%20AND%20PrintType=(%22act.reprint%22%20OR%20%22act.new%22%20OR%20%22bill.first%22%20OR%20%20%22bill.firstnongovintro%22%20OR%20%22bill.third%22)",
         "supports_feed": true,
         "last_feed_updated": "",
-        "last_polled_time": "2026-09-15T10:27:38.924379+05:30",
+        "last_polled_time": "2026-09-17T07:07:31.986824+05:30",
         "etag": "",
         "last_entry_ids": []
     },
