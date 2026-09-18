@@ -6,7 +6,7 @@
         "url": "http://legislation.nsw.gov.au:80/feed?desc=New%20or%20updated%20versions%20of%20Work%20Health%20and%20Safety%20Act%202011&id=title&name=Work%20Health%20and%20Safety%20Act%202011&query=VersionSeriesId=%22006d621b-1d07-43c1-89b3-eb74d9dca2b7%22%20AND%20PrintType=(%22act.reprint%22%20OR%20%22act.new%22%20OR%20%22bill.first%22%20OR%20%20%22bill.firstnongovintro%22%20OR%20%22bill.third%22)",
         "supports_feed": true,
         "last_feed_updated": "",
-        "last_polled_time": "2026-09-15T10:30:46.649464+05:30",
+        "last_polled_time": "2026-09-17T07:03:57.259006+05:30",
         "etag": "",
         "last_entry_ids": []
     },

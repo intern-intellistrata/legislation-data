@@ -6,7 +6,7 @@
         "url": "http://legislation.nsw.gov.au/feed?desc=New%20or%20updated%20versions%20of%20Strata%20Schemes%20Management%20Act%202015&id=title&name=Strata%20Schemes%20Management%20Act%202015&query=VersionSeriesId=%228c141545-96df-42e2-808b-728446f18d4d%22%20AND%20PrintType=(%22act.reprint%22%20OR%20%22act.new%22%20OR%20%22bill.first%22%20OR%20%22bill.firstnongovintro%22%20OR%20%22bill.third%22)",
         "supports_feed": true,
         "last_feed_updated": "2026-08-20T00:00:00+10:00",
-        "last_polled_time": "2026-09-15T10:28:14.482937+05:30",
+        "last_polled_time": "2026-09-17T07:01:49.185678+05:30",
         "etag": "",
         "last_entry_updates": {
             "act-2015-050__Current_version": "2026-08-20T00:00:00+10:00"
