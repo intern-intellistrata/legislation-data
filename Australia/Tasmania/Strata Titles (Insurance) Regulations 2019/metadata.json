@@ -4,7 +4,7 @@
         "url": "https://www.legislation.tas.gov.au/feed?desc=The%20authorising%20act%20for%20Strata%20Titles%20(Insurance)%20Regulations%202019&id=related&name=Strata%20Titles%20(Insurance)%20Regulations%202019&query=PrintType=%22act.reprint%22%20AND%20id=%22act-1998-017%22%20AND%20PitValid=%40pointInTime(%2220260728113329%22)",
         "supports_feed": true,
         "last_feed_updated": "2026-07-28T20:04:25+10:00",
-        "last_polled_time": "2026-09-17T07:15:59.080176+05:30",
+        "last_polled_time": "2026-09-22T06:49:31.006444+05:30",
         "etag": "",
         "last_entry_ids": [
             "act-1998-017"

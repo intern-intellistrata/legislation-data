@@ -6,7 +6,7 @@
     "scraper": {
         "type": "sa",
         "supports_scraper": true,
-        "last_polled_time": "2026-09-17T06:58:30.994285+05:30",
+        "last_polled_time": "2026-09-22T06:34:58.526726+05:30",
         "tracked_fields": {
             "latest_version_num": "",
             "previous_period": "(19 March 2021 - 08 December 2021, Authorised)",
