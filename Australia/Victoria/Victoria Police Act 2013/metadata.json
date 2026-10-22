@@ -1,16 +1,16 @@
 {
     "table_of_provisions": "1-14",
     "page_correction_index": 14,
-    "url": "https://www.legislation.vic.gov.au/in-force/acts/victoria-police-act-2013/052",
+    "url": "https://www.legislation.vic.gov.au/in-force/acts/victoria-police-act-2013/053",
     "feed": {
         "supports_feed": false
     },
     "scraper": {
         "type": "vic",
         "supports_scraper": true,
-        "last_polled_time": "2026-09-22T06:45:13.675835+05:30",
+        "last_polled_time": "2026-10-22T11:31:58.751256+05:30",
         "tracked_fields": {
-            "latest_version_num": "052",
+            "latest_version_num": "053",
             "previous_period": "",
             "current_size": "",
             "pdf_id": "",
@@ -19,5 +19,6 @@
     },
     "updates_available_on": [
         "act.reprint"
-    ]
+    ],
+    "last_update_success": true
 }

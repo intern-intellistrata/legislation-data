@@ -6,12 +6,13 @@
         "url": "http://legislation.nsw.gov.au:80/feed?desc=New%20or%20updated%20versions%20of%20Property%20and%20Stock%20Agents%20Regulation%202022&id=title&name=Property%20and%20Stock%20Agents%20Regulation%202022&query=VersionSeriesId=%22a26ade7d-c7ff-4d63-b06f-e4b8bbfa5497%22%20AND%20PrintType=(%22reprint%22%20OR%20%22published%22)",
         "supports_feed": true,
         "last_feed_updated": "",
-        "last_polled_time": "2026-09-22T06:41:34.288574+05:30",
+        "last_polled_time": "2026-10-09T14:24:58.251025+05:30",
         "etag": "",
         "last_entry_ids": []
     },
     "updates_available_on": [
         "reprint",
         "published"
-    ]
+    ],
+    "last_update_success": true
 }

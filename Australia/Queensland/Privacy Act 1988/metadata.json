@@ -1,8 +1,9 @@
 {
-  "table_of_provisions": "1-4",
-  "page_correction_index": null,
-  "url": "",
-  "feed": {
-    "supports_feed": false
-  }
+    "table_of_provisions": "1-4",
+    "page_correction_index": null,
+    "url": "",
+    "feed": {
+        "supports_feed": false
+    },
+    "last_update_success": true
 }

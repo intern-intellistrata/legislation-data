@@ -6,12 +6,13 @@
         "url": "https://www.legislation.qld.gov.au/feed?desc=New%20or%20updated%20versions%20of%20Body%20Corporate%20and%20Community%20Management%20(Accommodation%20Module)%20Regulation%202020&id=title&name=Body%20Corporate%20and%20Community%20Management%20(Accommodation%20Module)%20Regulation%202020&query=VersionSeriesId=%2201fe65f0-8c17-4509-86f4-29f9e4a1fc02%22%20AND%20PrintType=(%22reprint%22%20OR%20%22published%22)",
         "supports_feed": true,
         "last_feed_updated": "",
-        "last_polled_time": "2026-09-22T06:53:29.853132+05:30",
+        "last_polled_time": "2026-10-22T11:13:50.866502+05:30",
         "etag": "",
         "last_entry_ids": []
     },
     "updates_available_on": [
         "reprint",
         "published"
-    ]
+    ],
+    "last_update_success": true
 }

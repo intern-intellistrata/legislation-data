@@ -1,10 +1,9 @@
 {
-  "url": "",
-  "feed": {
-    "supports_feed": false
-  }
-  ,
-  "scraper": {
+    "url": "",
+    "feed": {
+        "supports_feed": false
+    },
+    "scraper": {
         "type": "sa",
         "supports_scraper": false,
         "last_polled_time": "",
@@ -18,5 +17,6 @@
     },
     "updates_available_on": [
         "act.reprint"
-    ]
+    ],
+    "last_update_success": true
 }
