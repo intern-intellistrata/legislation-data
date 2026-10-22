@@ -1,16 +1,16 @@
 {
     "table_of_provisions": "1-24",
     "page_correction_index": 24,
-    "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/occupational-health-and-safety-regulations-2017/017",
+    "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/occupational-health-and-safety-regulations-2017/018",
     "feed": {
         "supports_feed": false
     },
     "scraper": {
         "type": "vic",
         "supports_scraper": true,
-        "last_polled_time": "2026-10-22T11:26:05.909472+05:30",
+        "last_polled_time": "2026-10-22T21:05:43.138509+05:30",
         "tracked_fields": {
-            "latest_version_num": "017",
+            "latest_version_num": "018",
             "previous_period": "",
             "current_size": "",
             "pdf_id": "",
@@ -20,5 +20,5 @@
     "updates_available_on": [
         "act.reprint"
     ],
-    "last_update_success": false
+    "last_update_success": true
 }

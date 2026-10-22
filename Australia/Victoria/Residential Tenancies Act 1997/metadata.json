@@ -1,16 +1,16 @@
 {
-    "table_of_provisions": "1-39",
-    "page_correction_index": 40,
-    "url": "https://www.legislation.vic.gov.au/in-force/acts/residential-tenancies-act-1997/114",
+    "table_of_provisions": "1-38",
+    "page_correction_index": 38,
+    "url": "https://www.legislation.vic.gov.au/in-force/acts/residential-tenancies-act-1997/115",
     "feed": {
         "supports_feed": false
     },
     "scraper": {
         "type": "vic",
         "supports_scraper": true,
-        "last_polled_time": "2026-10-22T11:29:28.124399+05:30",
+        "last_polled_time": "2026-10-22T21:11:27.272361+05:30",
         "tracked_fields": {
-            "latest_version_num": "114",
+            "latest_version_num": "115",
             "previous_period": "",
             "current_size": "",
             "pdf_id": "",
@@ -20,5 +20,5 @@
     "updates_available_on": [
         "act.reprint"
     ],
-    "last_update_success": false
+    "last_update_success": true
 }

@@ -6,7 +6,7 @@
         "url": "https://www.legislation.qld.gov.au:443/feed?desc=New%20or%20updated%20versions%20of%20Residential%20Tenancies%20and%20Rooming%20Accommodation%20Act%202008&id=title&name=Residential%20Tenancies%20and%20Rooming%20Accommodation%20Act%202008&query=VersionSeriesId=%22ea413309-1965-432d-99a3-8b20208140c0%22%20AND%20PrintType=(%22act.reprint%22%20OR%20%22act.new%22%20OR%20%22bill.first%22%20OR%20%20%22bill.firstnongovintro%22%20OR%20%22bill.third%22)",
         "supports_feed": true,
         "last_feed_updated": "2026-08-17T00:00:00+10:00",
-        "last_polled_time": "2026-10-22T11:20:03.257706+05:30",
+        "last_polled_time": "2026-10-22T20:59:37.515436+05:30",
         "etag": "",
         "last_entry_updates": {
             "act-2008-073__Current_version": "2026-08-17T00:00:00+10:00"

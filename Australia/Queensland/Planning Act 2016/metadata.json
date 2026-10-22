@@ -6,7 +6,7 @@
         "url": "https://www.legislation.qld.gov.au:443/feed?desc=New%20or%20updated%20versions%20of%20Planning%20Act%202016&id=title&name=Planning%20Act%202016&query=VersionSeriesId=%22d4a7e9d3-f73d-48a3-9459-9be0b66a1c15%22%20AND%20PrintType=(%22act.reprint%22%20OR%20%22act.new%22%20OR%20%22bill.first%22%20OR%20%20%22bill.firstnongovintro%22%20OR%20%22bill.third%22)",
         "supports_feed": true,
         "last_feed_updated": "2026-09-03T00:00:00+10:00",
-        "last_polled_time": "2026-10-22T11:17:25.267652+05:30",
+        "last_polled_time": "2026-10-22T20:58:32.993252+05:30",
         "etag": "",
         "last_entry_updates": {
             "act-2016-025__Current_version": "2026-09-03T00:00:00+10:00"
