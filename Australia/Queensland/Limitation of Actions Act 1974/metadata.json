@@ -6,7 +6,7 @@
         "url": "https://www.legislation.qld.gov.au:443/feed?desc=New%20or%20updated%20versions%20of%20Limitation%20of%20Actions%20Act%201974&id=title&name=Limitation%20of%20Actions%20Act%201974&query=VersionSeriesId=%22e1a0f3d1-2660-4dd8-9dd3-39f5f5b50738%22%20AND%20PrintType=(%22act.reprint%22%20OR%20%22act.new%22%20OR%20%22bill.first%22%20OR%20%20%22bill.firstnongovintro%22%20OR%20%22bill.third%22)",
         "supports_feed": true,
         "last_feed_updated": "",
-        "last_polled_time": "2026-10-22T20:55:47.847925+05:30",
+        "last_polled_time": "2026-10-26T12:41:02.165797+05:30",
         "etag": "",
         "last_entry_ids": []
     },
