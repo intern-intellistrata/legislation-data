@@ -8,7 +8,7 @@
     "scraper": {
         "type": "vic",
         "supports_scraper": true,
-        "last_polled_time": "2026-10-26T12:49:16.365958+05:30",
+        "last_polled_time": "2026-11-25T05:48:16.783226+05:30",
         "tracked_fields": {
             "latest_version_num": "024",
             "previous_period": "",

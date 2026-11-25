@@ -1,16 +1,16 @@
 {
     "table_of_provisions": "1-2",
     "page_correction_index": 2,
-    "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/owners-corporations-regulations-2018/002",
+    "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/owners-corporations-regulations-2018/003",
     "feed": {
         "supports_feed": false
     },
     "scraper": {
         "type": "vic",
         "supports_scraper": true,
-        "last_polled_time": "2026-10-26T12:49:30.464940+05:30",
+        "last_polled_time": "2026-11-25T05:51:05.284173+05:30",
         "tracked_fields": {
-            "latest_version_num": "002",
+            "latest_version_num": "003",
             "previous_period": "",
             "current_size": "",
             "pdf_id": "",
